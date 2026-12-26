@@ -1,0 +1,110 @@
+{
+ "scene": "city",
+ "look": 0,
+ "style": "electro",
+ "sections": {
+  "A": {
+   "travel": "none",
+   "formation": "arc"
+  },
+  "B": {
+   "travel": "none",
+   "formation": "stagger"
+  },
+  "C": {
+   "travel": "stepTouch",
+   "formation": "line"
+  },
+  "D": {
+   "travel": "fwdBack",
+   "formation": "wedge"
+  }
+ },
+ "hooks": [
+  {
+   "section": "C",
+   "beat": 0,
+   "gesture": "fly"
+  },
+  {
+   "section": "C",
+   "beat": 4,
+   "gesture": "shrug"
+  },
+  {
+   "section": "C",
+   "beat": 8,
+   "gesture": "point_you"
+  },
+  {
+   "section": "C",
+   "beat": 12,
+   "gesture": "push_away"
+  },
+  {
+   "section": "D",
+   "beat": 0,
+   "gesture": "dream"
+  },
+  {
+   "section": "D",
+   "beat": 8,
+   "gesture": "pray"
+  }
+ ],
+ "cues": [
+  {
+   "t": 54,
+   "gesture": "fly"
+  },
+  {
+   "t": 58,
+   "gesture": "shrug"
+  },
+  {
+   "t": 62,
+   "gesture": "push_away"
+  },
+  {
+   "t": 64,
+   "gesture": "no"
+  },
+  {
+   "t": 66,
+   "gesture": "shrug"
+  },
+  {
+   "t": 71,
+   "gesture": "dream"
+  },
+  {
+   "t": 73,
+   "gesture": "strong"
+  },
+  {
+   "t": 77,
+   "gesture": "pray"
+  },
+  {
+   "t": 100,
+   "gesture": "push_away"
+  },
+  {
+   "t": 126,
+   "gesture": "fall"
+  },
+  {
+   "t": 134,
+   "gesture": "dream"
+  },
+  {
+   "t": 185,
+   "gesture": "shrug"
+  },
+  {
+   "t": 191,
+   "gesture": "pray"
+  }
+ ],
+ "why": "Hard, mechanical moves for a song about people hitting each other, broken up by open palms asking why."
+}

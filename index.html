@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beatprint</title>
+  <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <main id="app">
+    <!-- Home -->
+    <section class="screen" id="screen-home">
+      <div class="home-grid">
+        <div class="home-copy">
+          <p class="brand">Beatprint</p>
+          <h1>Drop in a song.<br />Dance what it sounds like.</h1>
+          <p class="lede">Beatprint listens to any track, finds its beat and its sections, and builds a dance routine to match. Follow the dancer; your camera scores how closely you hit each move.</p>
+          <div class="actions">
+            <button class="btn primary" id="pick">Choose a song</button>
+            <button class="btn" id="demo">Try the demo beat</button>
+          </div>
+          <p class="fine">MP3, WAV, M4A, OGG or FLAC. The song and the camera picture stay on this computer.</p>
+          <p class="error" id="home-error" hidden></p>
+          <input type="file" id="file" accept="audio/*" hidden />
+          <div class="library" id="library" hidden>
+            <h3>Your songs</h3>
+            <ul id="library-list"></ul>
+          </div>
+        </div>
+        <canvas id="home-art" aria-hidden="true"></canvas>
+      </div>
+      <div class="drop-hint" id="drop-hint">Drop the song anywhere</div>
+    </section>
+
+    <!-- Analysing -->
+    <section class="screen centered" id="screen-analyzing" hidden>
+      <p class="brand">Beatprint</p>
+      <h2 id="an-title">Listening…</h2>
+      <div class="bar"><div class="bar-fill" id="an-bar"></div></div>
+      <p class="fine" id="an-step">Decoding audio</p>
+    </section>
+
+    <!-- Level preview -->
+    <section class="screen" id="screen-level" hidden>
+      <div class="level-wrap">
+        <header class="level-head">
+          <button class="link" id="back">← Different song</button>
+          <h2 id="lv-title"></h2>
+        </header>
+        <aside class="level-side">
+          <canvas id="lv-preview" aria-hidden="true"></canvas>
+          <p class="pv-label" id="pv-label"></p>
+          <button class="btn primary big" id="start">Start dancing</button>
+          <p class="error" id="lv-error" hidden></p>
+        </aside>
+        <div class="level-main">
+        <dl class="stats">
+          <div><dt>Tempo</dt><dd id="lv-bpm"></dd></div>
+          <div><dt>Length</dt><dd id="lv-len"></dd></div>
+          <div><dt>Moves</dt><dd id="lv-moves"></dd></div>
+          <div><dt>Your best</dt><dd id="lv-best"></dd></div>
+        </dl>
+        <canvas id="lv-timeline"></canvas>
+        <p class="fine">The routine across the song. Each colour is a section; sections that sound alike share the same moves.</p>
+
+        <div class="options">
+          <fieldset>
+            <legend>Difficulty</legend>
+            <div class="seg" id="difficulty">
+              <button data-v="easy">Easy</button>
+              <button data-v="normal" class="on">Normal</button>
+              <button data-v="hard">Hard</button>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Scoring</legend>
+            <div class="seg" id="mode">
+              <button data-v="camera" class="on">Camera scores me</button>
+              <button data-v="follow">Just follow along</button>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Scene</legend>
+            <select id="theme" class="select"></select>
+            <button class="btn small" id="shuffle" type="button">Shuffle look</button>
+          </fieldset>
+          <fieldset>
+            <legend>Graphics</legend>
+            <select id="quality" class="select">
+              <option value="auto">Automatic</option>
+              <option value="high">Always full detail</option>
+              <option value="low">Faster, less detail</option>
+            </select>
+          </fieldset>
+          <fieldset>
+            <legend>Choreography by Claude</legend>
+            <button class="btn small" id="plan-copy" type="button">Copy brief for Claude</button>
+            <button class="btn small" id="plan-paste" type="button">Paste Claude's plan</button>
+            <button class="btn small" id="plan-remove" type="button" hidden>Remove plan</button>
+          </fieldset>
+          <fieldset>
+            <legend>Lyrics language</legend>
+            <select id="lang" class="select">
+              <option value="english">English</option>
+              <option value="turkish">Turkish</option>
+              <option value="spanish">Spanish</option>
+              <option value="french">French</option>
+              <option value="german">German</option>
+              <option value="italian">Italian</option>
+              <option value="portuguese">Portuguese</option>
+              <option value="korean">Korean</option>
+              <option value="japanese">Japanese</option>
+            </select>
+          </fieldset>
+        </div>
+        <p class="fine" id="theme-status" aria-live="polite"></p>
+        <p class="fine" id="lv-note">Stand far enough back that the camera sees you head to knees. Mirror the dancer: yellow hand is your left, teal is your right.</p>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="plan-dialog">
+      <h3 id="plan-dialog-title">Paste Claude's answer</h3>
+      <textarea id="plan-text" rows="12" spellcheck="false" aria-labelledby="plan-dialog-title"></textarea>
+      <p class="error" id="plan-error" hidden></p>
+      <div class="actions">
+        <button class="btn primary small" id="plan-apply" type="button">Use this plan</button>
+        <button class="btn small" id="plan-cancel" type="button">Close</button>
+      </div>
+    </dialog>
+
+    <!-- Game -->
+    <section class="screen game" id="screen-game" hidden>
+      <canvas id="stage3d"></canvas>
+      <canvas id="stage"></canvas>
+      <div class="hud">
+        <div class="hud-left">
+          <div class="score" id="hud-score">0</div>
+          <div class="streak" id="hud-streak"></div>
+          <div class="stars" id="hud-stars" hidden><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></div>
+        </div>
+        <button class="btn small" id="pause">Pause</button>
+      </div>
+      <div class="progress"><div id="hud-progress"></div></div>
+      <div class="cam" id="cam" hidden>
+        <canvas id="cam-canvas" width="640" height="480"></canvas>
+        <div class="match" title="How close you are to the next move"><div id="cam-match"></div></div>
+        <p id="cam-warn" hidden>Step back so I can see you</p>
+      </div>
+      <video id="video" playsinline muted hidden></video>
+      <div class="overlay" id="pause-overlay" hidden>
+        <h2>Paused</h2>
+        <div class="actions">
+          <button class="btn primary" id="resume">Keep dancing</button>
+          <button class="btn" id="restart">Restart</button>
+          <button class="btn" id="quit">Quit</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="screen centered" id="screen-results" hidden>
+      <p class="brand" id="rs-song"></p>
+      <div class="rank" id="rs-rank"></div>
+      <div class="stars big" id="rs-stars"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></div>
+      <h2 id="rs-headline"></h2>
+      <canvas id="rs-sections" hidden></canvas>
+      <p class="fine" id="rs-sections-note" hidden>How well each part of the song went. Taller is better.</p>
+      <dl class="stats" id="rs-stats"></dl>
+      <div class="actions">
+        <button class="btn primary" id="again">Dance it again</button>
+        <button class="btn" id="tune">Change settings</button>
+        <button class="btn" id="new-song">New song</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

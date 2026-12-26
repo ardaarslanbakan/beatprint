@@ -1,0 +1,116 @@
+{
+ "scene": "city",
+ "look": 0,
+ "style": "hiphop",
+ "sections": {
+  "A": {
+   "travel": "none",
+   "formation": "arc"
+  },
+  "B": {
+   "travel": "stepTouch",
+   "formation": "arc"
+  },
+  "C": {
+   "travel": "box",
+   "formation": "stagger"
+  },
+  "D": {
+   "travel": "fwdBack",
+   "formation": "wedge"
+  },
+  "E": {
+   "travel": "travel",
+   "formation": "line"
+  },
+  "F": {
+   "travel": "none",
+   "formation": "arc"
+  }
+ },
+ "hooks": [
+  {
+   "section": "D",
+   "beat": 0,
+   "gesture": "no"
+  },
+  {
+   "section": "D",
+   "beat": 8,
+   "gesture": "wave"
+  },
+  {
+   "section": "E",
+   "beat": 0,
+   "gesture": "snap"
+  },
+  {
+   "section": "E",
+   "beat": 8,
+   "gesture": "point_away"
+  }
+ ],
+ "cues": [
+  {
+   "t": 1.5,
+   "gesture": "snap"
+  },
+  {
+   "t": 10,
+   "gesture": "cheers"
+  },
+  {
+   "t": 26,
+   "gesture": "shrug"
+  },
+  {
+   "t": 32,
+   "gesture": "turn_away"
+  },
+  {
+   "t": 34,
+   "gesture": "dream"
+  },
+  {
+   "t": 36,
+   "gesture": "push_away"
+  },
+  {
+   "t": 43,
+   "gesture": "look_far"
+  },
+  {
+   "t": 47,
+   "gesture": "no"
+  },
+  {
+   "t": 50,
+   "gesture": "push_away"
+  },
+  {
+   "t": 56,
+   "gesture": "look_far"
+  },
+  {
+   "t": 63,
+   "gesture": "push_away"
+  },
+  {
+   "t": 67,
+   "gesture": "snap"
+  },
+  {
+   "t": 85,
+   "gesture": "bow"
+  },
+  {
+   "t": 95,
+   "gesture": "no"
+  },
+  {
+   "t": 99,
+   "gesture": "look_far"
+  }
+ ],
+ "why": "Over in a finger snap: low, heavy hip-hop grooves with crossed arms and a cold wave goodbye."
+}

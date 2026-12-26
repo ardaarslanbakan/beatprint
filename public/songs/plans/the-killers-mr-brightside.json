@@ -1,0 +1,191 @@
+{
+ "scene": "city",
+ "look": 0,
+ "style": "rock",
+ "sections": {
+  "A": {
+   "travel": "none",
+   "formation": "arc"
+  },
+  "B": {
+   "travel": "stepTouch",
+   "formation": "arc"
+  },
+  "C": {
+   "travel": "stepTouch",
+   "formation": "stagger"
+  },
+  "D": {
+   "travel": "fwdBack",
+   "formation": "wedge"
+  },
+  "E": {
+   "travel": "zigzag",
+   "formation": "line"
+  },
+  "F": {
+   "travel": "travel",
+   "formation": "wedge"
+  },
+  "G": {
+   "travel": "none",
+   "formation": "arc"
+  }
+ },
+ "hooks": [
+  {
+   "section": "F",
+   "beat": 0,
+   "gesture": "no"
+  },
+  {
+   "section": "F",
+   "beat": 8,
+   "gesture": "fall"
+  },
+  {
+   "section": "E",
+   "beat": 0,
+   "gesture": "look_far"
+  }
+ ],
+ "cues": [
+  {
+   "t": 9,
+   "gesture": "rise"
+  },
+  {
+   "t": 11,
+   "gesture": "reach_out"
+  },
+  {
+   "t": 14,
+   "gesture": "kiss"
+  },
+  {
+   "t": 18,
+   "gesture": "shrug"
+  },
+  {
+   "t": 21,
+   "gesture": "sleep"
+  },
+  {
+   "t": 24,
+   "gesture": "point_away"
+  },
+  {
+   "t": 27,
+   "gesture": "fall"
+  },
+  {
+   "t": 30,
+   "gesture": "dream"
+  },
+  {
+   "t": 34,
+   "gesture": "point_away"
+  },
+  {
+   "t": 37,
+   "gesture": "push_away"
+  },
+  {
+   "t": 41,
+   "gesture": "no"
+  },
+  {
+   "t": 44,
+   "gesture": "fall"
+  },
+  {
+   "t": 56,
+   "gesture": "hug"
+  },
+  {
+   "t": 62,
+   "gesture": "sweep_side"
+  },
+  {
+   "t": 67,
+   "gesture": "shrug"
+  },
+  {
+   "t": 70,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 73,
+   "gesture": "point_up"
+  },
+  {
+   "t": 76,
+   "gesture": "watch_you"
+  },
+  {
+   "t": 81,
+   "gesture": "both_up"
+  },
+  {
+   "t": 100,
+   "gesture": "rise"
+  },
+  {
+   "t": 105,
+   "gesture": "kiss"
+  },
+  {
+   "t": 107,
+   "gesture": "shrug"
+  },
+  {
+   "t": 111,
+   "gesture": "sleep"
+  },
+  {
+   "t": 113,
+   "gesture": "point_away"
+  },
+  {
+   "t": 120,
+   "gesture": "fall"
+  },
+  {
+   "t": 123,
+   "gesture": "dream"
+  },
+  {
+   "t": 128,
+   "gesture": "push_away"
+  },
+  {
+   "t": 138,
+   "gesture": "cry"
+  },
+  {
+   "t": 140,
+   "gesture": "fall"
+  },
+  {
+   "t": 161,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 164,
+   "gesture": "point_up"
+  },
+  {
+   "t": 168,
+   "gesture": "watch_you"
+  },
+  {
+   "t": 173,
+   "gesture": "both_up"
+  },
+  {
+   "t": 208,
+   "gesture": "no"
+  }
+ ],
+ "why": "Jealousy on a rooftop at night: he cannot look and cannot look away, until the chorus forces his eyes and arms open."
+}

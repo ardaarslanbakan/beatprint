@@ -1,0 +1,114 @@
+{
+ "scene": "beach",
+ "look": 2,
+ "style": "latin",
+ "sections": {
+  "A": {
+   "travel": "none",
+   "formation": "arc"
+  },
+  "B": {
+   "travel": "box",
+   "formation": "wedge"
+  },
+  "C": {
+   "travel": "travel",
+   "formation": "line"
+  },
+  "D": {
+   "travel": "stepTouch",
+   "formation": "arc"
+  },
+  "E": {
+   "travel": "fwdBack",
+   "formation": "stagger"
+  },
+  "F": {
+   "travel": "none",
+   "formation": "arc"
+  }
+ },
+ "hooks": [
+  {
+   "section": "C",
+   "beat": 0,
+   "gesture": "both_up"
+  },
+  {
+   "section": "C",
+   "beat": 4,
+   "gesture": "hug"
+  },
+  {
+   "section": "C",
+   "beat": 8,
+   "gesture": "sweep_side"
+  },
+  {
+   "section": "C",
+   "beat": 12,
+   "gesture": "clap_high"
+  },
+  {
+   "section": "D",
+   "beat": 0,
+   "gesture": "reach_out"
+  },
+  {
+   "section": "D",
+   "beat": 8,
+   "gesture": "hand_on_heart"
+  }
+ ],
+ "cues": [
+  {
+   "t": 26,
+   "gesture": "strong"
+  },
+  {
+   "t": 30,
+   "gesture": "no"
+  },
+  {
+   "t": 35,
+   "gesture": "together"
+  },
+  {
+   "t": 60,
+   "gesture": "shrug"
+  },
+  {
+   "t": 64,
+   "gesture": "push_away"
+  },
+  {
+   "t": 72,
+   "gesture": "shrug"
+  },
+  {
+   "t": 74,
+   "gesture": "point_away"
+  },
+  {
+   "t": 86,
+   "gesture": "wave"
+  },
+  {
+   "t": 146,
+   "gesture": "roll"
+  },
+  {
+   "t": 170,
+   "gesture": "look_far"
+  },
+  {
+   "t": 205,
+   "gesture": "spin"
+  },
+  {
+   "t": 219,
+   "gesture": "wave"
+  }
+ ],
+ "why": "A beach party with attitude: hips and box steps in the verses, and a call-and-clap chorus everyone does in one line."
+}

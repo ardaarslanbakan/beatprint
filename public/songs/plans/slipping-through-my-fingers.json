@@ -1,0 +1,146 @@
+{
+ "scene": "beach",
+ "look": 1,
+ "style": "flow",
+ "sections": {
+  "A": {
+   "travel": "none",
+   "formation": "arc"
+  },
+  "B": {
+   "travel": "none",
+   "formation": "arc"
+  },
+  "C": {
+   "travel": "none",
+   "formation": "stagger"
+  },
+  "D": {
+   "travel": "none",
+   "formation": "arc"
+  },
+  "E": {
+   "travel": "stepTouch",
+   "formation": "arc"
+  },
+  "F": {
+   "travel": "travel",
+   "formation": "wedge"
+  },
+  "G": {
+   "travel": "fwdBack",
+   "formation": "stagger"
+  },
+  "H": {
+   "travel": "box",
+   "formation": "arc"
+  }
+ },
+ "hooks": [
+  {
+   "section": "F",
+   "beat": 0,
+   "gesture": "reach_out"
+  },
+  {
+   "section": "F",
+   "beat": 8,
+   "gesture": "fall"
+  }
+ ],
+ "cues": [
+  {
+   "t": 10,
+   "gesture": "wave"
+  },
+  {
+   "t": 14,
+   "gesture": "dream"
+  },
+  {
+   "t": 18,
+   "gesture": "look_far"
+  },
+  {
+   "t": 24,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 31,
+   "gesture": "hug"
+  },
+  {
+   "t": 44,
+   "gesture": "both_up"
+  },
+  {
+   "t": 59,
+   "gesture": "reach_out"
+  },
+  {
+   "t": 64,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 70,
+   "gesture": "dream"
+  },
+  {
+   "t": 73,
+   "gesture": "shrug"
+  },
+  {
+   "t": 78,
+   "gesture": "rise"
+  },
+  {
+   "t": 86,
+   "gesture": "sleep"
+  },
+  {
+   "t": 94,
+   "gesture": "clock"
+  },
+  {
+   "t": 101,
+   "gesture": "hug"
+  },
+  {
+   "t": 116,
+   "gesture": "shrug"
+  },
+  {
+   "t": 122,
+   "gesture": "point_away"
+  },
+  {
+   "t": 132,
+   "gesture": "shrug"
+  },
+  {
+   "t": 148,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 157,
+   "gesture": "shrug"
+  },
+  {
+   "t": 162,
+   "gesture": "rise"
+  },
+  {
+   "t": 168,
+   "gesture": "pray"
+  },
+  {
+   "t": 174,
+   "gesture": "hug"
+  },
+  {
+   "t": 223,
+   "gesture": "wave"
+  }
+ ],
+ "why": "A parent at dusk watching a child grow up: soft, flowing arms that reach, hold for a moment, and let go."
+}

@@ -1,0 +1,139 @@
+{
+ "scene": "disco",
+ "look": 2,
+ "style": "disco",
+ "sections": {
+  "A": {
+   "travel": "stepTouch",
+   "formation": "arc"
+  },
+  "B": {
+   "travel": "stepTouch",
+   "formation": "arc"
+  },
+  "C": {
+   "travel": "travel",
+   "formation": "line"
+  },
+  "D": {
+   "travel": "box",
+   "formation": "stagger"
+  },
+  "E": {
+   "travel": "stepTouch",
+   "formation": "wedge"
+  },
+  "F": {
+   "travel": "fwdBack",
+   "formation": "arc"
+  },
+  "G": {
+   "travel": "zigzag",
+   "formation": "wedge"
+  },
+  "H": {
+   "travel": "none",
+   "formation": "arc"
+  }
+ },
+ "hooks": [
+  {
+   "section": "C",
+   "beat": 0,
+   "gesture": "disco_point"
+  },
+  {
+   "section": "C",
+   "beat": 8,
+   "gesture": "both_up"
+  },
+  {
+   "section": "C",
+   "beat": 12,
+   "gesture": "clap_high"
+  }
+ ],
+ "cues": [
+  {
+   "t": 28,
+   "gesture": "look_far"
+  },
+  {
+   "t": 32,
+   "gesture": "point_away"
+  },
+  {
+   "t": 44,
+   "gesture": "sweep_side"
+  },
+  {
+   "t": 48,
+   "gesture": "look_far"
+  },
+  {
+   "t": 56,
+   "gesture": "strong"
+  },
+  {
+   "t": 63,
+   "gesture": "shrug"
+  },
+  {
+   "t": 70,
+   "gesture": "both_up"
+  },
+  {
+   "t": 76,
+   "gesture": "roll"
+  },
+  {
+   "t": 89,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 96,
+   "gesture": "sway_up"
+  },
+  {
+   "t": 111,
+   "gesture": "both_up"
+  },
+  {
+   "t": 115,
+   "gesture": "look_far"
+  },
+  {
+   "t": 135,
+   "gesture": "point_you"
+  },
+  {
+   "t": 139,
+   "gesture": "push_away"
+  },
+  {
+   "t": 144,
+   "gesture": "look_far"
+  },
+  {
+   "t": 148,
+   "gesture": "shrug"
+  },
+  {
+   "t": 161,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 167,
+   "gesture": "clap_high"
+  },
+  {
+   "t": 177,
+   "gesture": "spin"
+  },
+  {
+   "t": 187,
+   "gesture": "look_far"
+  }
+ ],
+ "why": "A Friday-night dance floor: verses scan the room, and every chorus crowns her with pointed arms and claps overhead."
+}

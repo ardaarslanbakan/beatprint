@@ -1,0 +1,140 @@
+{
+ "scene": "love",
+ "look": 2,
+ "style": "pop",
+ "sections": {
+  "A": {
+   "travel": "stepTouch",
+   "formation": "wedge"
+  },
+  "B": {
+   "travel": "travel",
+   "formation": "line"
+  },
+  "C": {
+   "travel": "box",
+   "formation": "stagger"
+  },
+  "D": {
+   "travel": "fwdBack",
+   "formation": "arc"
+  },
+  "E": {
+   "travel": "travel",
+   "formation": "wedge"
+  },
+  "F": {
+   "travel": "zigzag",
+   "formation": "arc"
+  },
+  "G": {
+   "travel": "none",
+   "formation": "arc"
+  }
+ },
+ "hooks": [
+  {
+   "section": "B",
+   "beat": 0,
+   "gesture": "point_you"
+  },
+  {
+   "section": "B",
+   "beat": 8,
+   "gesture": "no"
+  },
+  {
+   "section": "E",
+   "beat": 0,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "section": "E",
+   "beat": 8,
+   "gesture": "push_away"
+  }
+ ],
+ "cues": [
+  {
+   "t": 5,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 10,
+   "gesture": "push_away"
+  },
+  {
+   "t": 14,
+   "gesture": "shrug"
+  },
+  {
+   "t": 20,
+   "gesture": "point_you"
+  },
+  {
+   "t": 35,
+   "gesture": "look_far"
+  },
+  {
+   "t": 40,
+   "gesture": "strong"
+  },
+  {
+   "t": 42,
+   "gesture": "no"
+  },
+  {
+   "t": 46,
+   "gesture": "mirror"
+  },
+  {
+   "t": 55,
+   "gesture": "no"
+  },
+  {
+   "t": 65,
+   "gesture": "mirror"
+  },
+  {
+   "t": 78,
+   "gesture": "push_away"
+  },
+  {
+   "t": 84,
+   "gesture": "shrug"
+  },
+  {
+   "t": 104,
+   "gesture": "mirror"
+  },
+  {
+   "t": 116,
+   "gesture": "dream"
+  },
+  {
+   "t": 143,
+   "gesture": "reach_out"
+  },
+  {
+   "t": 148,
+   "gesture": "shrug"
+  },
+  {
+   "t": 150,
+   "gesture": "spin"
+  },
+  {
+   "t": 160,
+   "gesture": "spin"
+  },
+  {
+   "t": 163,
+   "gesture": "turn_away"
+  },
+  {
+   "t": 194,
+   "gesture": "heart"
+  }
+ ],
+ "why": "An accusation set in a dark hall of hearts: pointing at someone in love only with the mirror, then pushing them away."
+}

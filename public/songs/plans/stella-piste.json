@@ -1,0 +1,128 @@
+{
+ "scene": "snow",
+ "look": 1,
+ "style": "pop",
+ "sections": {
+  "A": {
+   "travel": "none",
+   "formation": "arc"
+  },
+  "B": {
+   "travel": "none",
+   "formation": "stagger"
+  },
+  "C": {
+   "travel": "stepTouch",
+   "formation": "arc"
+  },
+  "D": {
+   "travel": "travel",
+   "formation": "wedge"
+  },
+  "E": {
+   "travel": "box",
+   "formation": "line"
+  },
+  "F": {
+   "travel": "fwdBack",
+   "formation": "arc"
+  },
+  "G": {
+   "travel": "none",
+   "formation": "arc"
+  }
+ },
+ "hooks": [
+  {
+   "section": "D",
+   "beat": 0,
+   "gesture": "dream"
+  },
+  {
+   "section": "D",
+   "beat": 8,
+   "gesture": "look_far"
+  },
+  {
+   "section": "E",
+   "beat": 0,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "section": "E",
+   "beat": 8,
+   "gesture": "reach_out"
+  }
+ ],
+ "cues": [
+  {
+   "t": 3,
+   "gesture": "reach_out"
+  },
+  {
+   "t": 15,
+   "gesture": "dream"
+  },
+  {
+   "t": 22,
+   "gesture": "no"
+  },
+  {
+   "t": 26,
+   "gesture": "cry"
+  },
+  {
+   "t": 44,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 52,
+   "gesture": "look_far"
+  },
+  {
+   "t": 55,
+   "gesture": "shrug"
+  },
+  {
+   "t": 59,
+   "gesture": "reach_out"
+  },
+  {
+   "t": 62,
+   "gesture": "push_away"
+  },
+  {
+   "t": 75,
+   "gesture": "push_away"
+  },
+  {
+   "t": 83,
+   "gesture": "no"
+  },
+  {
+   "t": 93,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 127,
+   "gesture": "reach_out"
+  },
+  {
+   "t": 130,
+   "gesture": "shrug"
+  },
+  {
+   "t": 168,
+   "gesture": "dream"
+  },
+  {
+   "t": 183,
+   "gesture": "reach_out"
+  },
+  {
+   "t": 191,
+   "gesture": "no"
+  }
+ ],
+ "why": "A full stop under cold northern lights: reaching for a hand, remembering a look, and finally refusing to ask again."
+}

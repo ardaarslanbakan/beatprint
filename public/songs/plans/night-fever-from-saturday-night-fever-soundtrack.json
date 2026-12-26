@@ -1,0 +1,120 @@
+{
+ "scene": "disco",
+ "look": 1,
+ "style": "disco",
+ "sections": {
+  "A": {
+   "travel": "stepTouch",
+   "formation": "arc"
+  },
+  "B": {
+   "travel": "stepTouch",
+   "formation": "arc"
+  },
+  "C": {
+   "travel": "box",
+   "formation": "stagger"
+  },
+  "D": {
+   "travel": "travel",
+   "formation": "line"
+  },
+  "E": {
+   "travel": "fwdBack",
+   "formation": "arc"
+  },
+  "F": {
+   "travel": "zigzag",
+   "formation": "wedge"
+  },
+  "G": {
+   "travel": "stepTouch",
+   "formation": "stagger"
+  },
+  "H": {
+   "travel": "none",
+   "formation": "arc"
+  }
+ },
+ "hooks": [
+  {
+   "section": "D",
+   "beat": 0,
+   "gesture": "disco_point"
+  },
+  {
+   "section": "D",
+   "beat": 8,
+   "gesture": "sweep_side"
+  },
+  {
+   "section": "F",
+   "beat": 0,
+   "gesture": "both_up"
+  },
+  {
+   "section": "F",
+   "beat": 8,
+   "gesture": "clap_high"
+  }
+ ],
+ "cues": [
+  {
+   "t": 19,
+   "gesture": "look_far"
+  },
+  {
+   "t": 23,
+   "gesture": "fall"
+  },
+  {
+   "t": 26,
+   "gesture": "fly"
+  },
+  {
+   "t": 28,
+   "gesture": "disco_point"
+  },
+  {
+   "t": 32,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 44,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 58,
+   "gesture": "roll"
+  },
+  {
+   "t": 104,
+   "gesture": "strong"
+  },
+  {
+   "t": 110,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 128,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 133,
+   "gesture": "sway_up"
+  },
+  {
+   "t": 157,
+   "gesture": "clap_high"
+  },
+  {
+   "t": 160,
+   "gesture": "fly"
+  },
+  {
+   "t": 204,
+   "gesture": "reach_out"
+  }
+ ],
+ "why": "The floor as a slow burn: cool, strutting side travel with one arm aimed at the lights whenever the fever comes round."
+}

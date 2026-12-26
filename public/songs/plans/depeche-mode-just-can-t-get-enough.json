@@ -1,0 +1,111 @@
+{
+ "scene": "disco",
+ "look": 1,
+ "style": "electro",
+ "sections": {
+  "A": {
+   "travel": "none",
+   "formation": "arc"
+  },
+  "B": {
+   "travel": "stepTouch",
+   "formation": "arc"
+  },
+  "C": {
+   "travel": "stepTouch",
+   "formation": "wedge"
+  },
+  "D": {
+   "travel": "travel",
+   "formation": "line"
+  },
+  "E": {
+   "travel": "box",
+   "formation": "arc"
+  },
+  "F": {
+   "travel": "zigzag",
+   "formation": "wedge"
+  },
+  "G": {
+   "travel": "fwdBack",
+   "formation": "stagger"
+  },
+  "H": {
+   "travel": "none",
+   "formation": "arc"
+  }
+ },
+ "hooks": [
+  {
+   "section": "D",
+   "beat": 0,
+   "gesture": "both_up"
+  },
+  {
+   "section": "D",
+   "beat": 8,
+   "gesture": "clap_high"
+  },
+  {
+   "section": "C",
+   "beat": 8,
+   "gesture": "reach_out"
+  }
+ ],
+ "cues": [
+  {
+   "t": 31,
+   "gesture": "point_you"
+  },
+  {
+   "t": 39,
+   "gesture": "sweep_side"
+  },
+  {
+   "t": 41,
+   "gesture": "heart"
+  },
+  {
+   "t": 61,
+   "gesture": "together"
+  },
+  {
+   "t": 65,
+   "gesture": "walk"
+  },
+  {
+   "t": 69,
+   "gesture": "dream"
+  },
+  {
+   "t": 76,
+   "gesture": "strong"
+  },
+  {
+   "t": 136,
+   "gesture": "rain"
+  },
+  {
+   "t": 138,
+   "gesture": "point_up"
+  },
+  {
+   "t": 144,
+   "gesture": "fly"
+  },
+  {
+   "t": 154,
+   "gesture": "heart"
+  },
+  {
+   "t": 206,
+   "gesture": "reach_out"
+  },
+  {
+   "t": 210,
+   "gesture": "both_up"
+  }
+ ],
+ "why": "Giddy, greedy joy: snappy robot-clean steps that keep grabbing for more, opening into rainbows in the last verse."
+}

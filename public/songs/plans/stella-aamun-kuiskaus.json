@@ -1,0 +1,102 @@
+{
+ "scene": "forest",
+ "look": 2,
+ "style": "pop",
+ "sections": {
+  "A": {
+   "travel": "travel",
+   "formation": "wedge"
+  },
+  "B": {
+   "travel": "stepTouch",
+   "formation": "arc"
+  },
+  "C": {
+   "travel": "none",
+   "formation": "stagger"
+  },
+  "D": {
+   "travel": "none",
+   "formation": "arc"
+  }
+ },
+ "hooks": [
+  {
+   "section": "B",
+   "beat": 0,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "section": "B",
+   "beat": 8,
+   "gesture": "reach_out"
+  }
+ ],
+ "cues": [
+  {
+   "t": 59,
+   "gesture": "rise"
+  },
+  {
+   "t": 61,
+   "gesture": "reach_out"
+  },
+  {
+   "t": 64,
+   "gesture": "point_up"
+  },
+  {
+   "t": 71,
+   "gesture": "look_far"
+  },
+  {
+   "t": 99,
+   "gesture": "look_far"
+  },
+  {
+   "t": 102,
+   "gesture": "shrug"
+  },
+  {
+   "t": 107,
+   "gesture": "reach_out"
+  },
+  {
+   "t": 111,
+   "gesture": "dream"
+  },
+  {
+   "t": 120,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 125,
+   "gesture": "look_far"
+  },
+  {
+   "t": 130,
+   "gesture": "dream"
+  },
+  {
+   "t": 134,
+   "gesture": "hug"
+  },
+  {
+   "t": 166,
+   "gesture": "shout"
+  },
+  {
+   "t": 170,
+   "gesture": "dream"
+  },
+  {
+   "t": 175,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 186,
+   "gesture": "pray"
+  }
+ ],
+ "why": "A whisper at dawn: the dance wakes with the light, then keeps returning to memory and a voice still heard."
+}

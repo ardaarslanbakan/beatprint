@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+*.local
+.env*
+
+# Copied from node_modules on install
+public/mediapipe-wasm
+
+# Recordings are not ours to publish
+*.mp3
+*.wav
+*.m4a
+*.flac

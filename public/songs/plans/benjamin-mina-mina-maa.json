@@ -1,0 +1,141 @@
+{
+ "scene": "space",
+ "look": 2,
+ "style": "pop",
+ "sections": {
+  "A": {
+   "travel": "none",
+   "formation": "arc"
+  },
+  "B": {
+   "travel": "none",
+   "formation": "stagger"
+  },
+  "C": {
+   "travel": "stepTouch",
+   "formation": "wedge"
+  },
+  "D": {
+   "travel": "none",
+   "formation": "arc"
+  },
+  "E": {
+   "travel": "travel",
+   "formation": "line"
+  },
+  "F": {
+   "travel": "zigzag",
+   "formation": "wedge"
+  },
+  "G": {
+   "travel": "fwdBack",
+   "formation": "arc"
+  },
+  "H": {
+   "travel": "none",
+   "formation": "stagger"
+  }
+ },
+ "hooks": [
+  {
+   "section": "E",
+   "beat": 0,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "section": "E",
+   "beat": 4,
+   "gesture": "both_up"
+  },
+  {
+   "section": "E",
+   "beat": 8,
+   "gesture": "strong"
+  },
+  {
+   "section": "E",
+   "beat": 12,
+   "gesture": "point_up"
+  },
+  {
+   "section": "F",
+   "beat": 0,
+   "gesture": "fly"
+  }
+ ],
+ "cues": [
+  {
+   "t": 20,
+   "gesture": "no"
+  },
+  {
+   "t": 27,
+   "gesture": "point_you"
+  },
+  {
+   "t": 36,
+   "gesture": "no"
+  },
+  {
+   "t": 40,
+   "gesture": "run"
+  },
+  {
+   "t": 44,
+   "gesture": "fall"
+  },
+  {
+   "t": 62,
+   "gesture": "hug"
+  },
+  {
+   "t": 68,
+   "gesture": "rise"
+  },
+  {
+   "t": 70,
+   "gesture": "pray"
+  },
+  {
+   "t": 95,
+   "gesture": "dream"
+  },
+  {
+   "t": 101,
+   "gesture": "no"
+  },
+  {
+   "t": 130,
+   "gesture": "point_up"
+  },
+  {
+   "t": 136,
+   "gesture": "point_up"
+  },
+  {
+   "t": 155,
+   "gesture": "point_away"
+  },
+  {
+   "t": 161,
+   "gesture": "heart"
+  },
+  {
+   "t": 163,
+   "gesture": "cheers"
+  },
+  {
+   "t": 165,
+   "gesture": "rise"
+  },
+  {
+   "t": 186,
+   "gesture": "hug"
+  },
+  {
+   "t": 193,
+   "gesture": "shrug"
+  }
+ ],
+ "why": "A planet of one: done chasing anyone else, the chorus points back at himself and then straight up at his own heaven."
+}

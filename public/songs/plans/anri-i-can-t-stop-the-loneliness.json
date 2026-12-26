@@ -1,0 +1,111 @@
+{
+ "scene": "city",
+ "look": 1,
+ "style": "pop",
+ "sections": {
+  "A": {
+   "travel": "none",
+   "formation": "stagger"
+  },
+  "B": {
+   "travel": "stepTouch",
+   "formation": "arc"
+  },
+  "C": {
+   "travel": "stepTouch",
+   "formation": "stagger"
+  },
+  "D": {
+   "travel": "travel",
+   "formation": "wedge"
+  },
+  "E": {
+   "travel": "box",
+   "formation": "arc"
+  },
+  "F": {
+   "travel": "none",
+   "formation": "arc"
+  },
+  "G": {
+   "travel": "fwdBack",
+   "formation": "wedge"
+  },
+  "H": {
+   "travel": "zigzag",
+   "formation": "line"
+  }
+ },
+ "hooks": [
+  {
+   "section": "D",
+   "beat": 0,
+   "gesture": "no"
+  },
+  {
+   "section": "D",
+   "beat": 8,
+   "gesture": "hug"
+  },
+  {
+   "section": "D",
+   "beat": 12,
+   "gesture": "reach_out"
+  }
+ ],
+ "cues": [
+  {
+   "t": 35,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 49,
+   "gesture": "shrug"
+  },
+  {
+   "t": 55,
+   "gesture": "dream"
+  },
+  {
+   "t": 91,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 98,
+   "gesture": "look_far"
+  },
+  {
+   "t": 106,
+   "gesture": "rise"
+  },
+  {
+   "t": 111,
+   "gesture": "point_away"
+  },
+  {
+   "t": 132,
+   "gesture": "kiss"
+  },
+  {
+   "t": 145,
+   "gesture": "hug"
+  },
+  {
+   "t": 163,
+   "gesture": "spin"
+  },
+  {
+   "t": 166,
+   "gesture": "point_away"
+  },
+  {
+   "t": 191,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 247,
+   "gesture": "fall"
+  }
+ ],
+ "why": "City lights after a breakup: bright, bouncy steps on top, with arms that keep closing around an empty space."
+}

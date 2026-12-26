@@ -1,0 +1,148 @@
+{
+ "scene": "city",
+ "look": 1,
+ "style": "disco",
+ "sections": {
+  "A": {
+   "travel": "stepTouch",
+   "formation": "arc"
+  },
+  "B": {
+   "travel": "stepTouch",
+   "formation": "arc"
+  },
+  "C": {
+   "travel": "box",
+   "formation": "stagger"
+  },
+  "D": {
+   "travel": "travel",
+   "formation": "line"
+  },
+  "E": {
+   "travel": "fwdBack",
+   "formation": "wedge"
+  },
+  "F": {
+   "travel": "zigzag",
+   "formation": "arc"
+  },
+  "G": {
+   "travel": "none",
+   "formation": "stagger"
+  },
+  "H": {
+   "travel": "travel",
+   "formation": "wedge"
+  }
+ },
+ "hooks": [
+  {
+   "section": "D",
+   "beat": 0,
+   "gesture": "sweep_side"
+  },
+  {
+   "section": "D",
+   "beat": 8,
+   "gesture": "strong"
+  },
+  {
+   "section": "H",
+   "beat": 0,
+   "gesture": "sweep_side"
+  },
+  {
+   "section": "H",
+   "beat": 8,
+   "gesture": "sway_up"
+  }
+ ],
+ "cues": [
+  {
+   "t": 36,
+   "gesture": "dream"
+  },
+  {
+   "t": 40,
+   "gesture": "hug"
+  },
+  {
+   "t": 46,
+   "gesture": "push_away"
+  },
+  {
+   "t": 54,
+   "gesture": "fall"
+  },
+  {
+   "t": 59,
+   "gesture": "no"
+  },
+  {
+   "t": 73,
+   "gesture": "strong"
+  },
+  {
+   "t": 82,
+   "gesture": "fall"
+  },
+  {
+   "t": 87,
+   "gesture": "hug"
+  },
+  {
+   "t": 92,
+   "gesture": "look_far"
+  },
+  {
+   "t": 101,
+   "gesture": "hand_on_heart"
+  },
+  {
+   "t": 139,
+   "gesture": "shrug"
+  },
+  {
+   "t": 141,
+   "gesture": "push_away"
+  },
+  {
+   "t": 145,
+   "gesture": "look_far"
+  },
+  {
+   "t": 155,
+   "gesture": "strong"
+  },
+  {
+   "t": 163,
+   "gesture": "point_away"
+  },
+  {
+   "t": 183,
+   "gesture": "strong"
+  },
+  {
+   "t": 192,
+   "gesture": "fall"
+  },
+  {
+   "t": 201,
+   "gesture": "look_far"
+  },
+  {
+   "t": 210,
+   "gesture": "point_up"
+  },
+  {
+   "t": 273,
+   "gesture": "look_far"
+  },
+  {
+   "t": 300,
+   "gesture": "shrug"
+  }
+ ],
+ "why": "Busy and brave by day, undone after dark: confident disco steps that keep being swept aside when night falls."
+}
