@@ -54,3 +54,7 @@ A plan can tell the game what a song is about: which scene and style suit it, ho
 The dancers are not animated from motion capture or model files. Each body is built from code every frame, over joints posed by the choreography. `lab.html` freezes any scene or move while you work on it, for example `/lab.html?scene=disco&gesture=jump&close=2`.
 
 Built with [three.js](https://threejs.org), [MediaPipe](https://ai.google.dev/edge/mediapipe), [Transformers.js](https://huggingface.co/docs/transformers.js) and [Vite](https://vite.dev).
+
+## Licence
+
+[MIT](LICENSE). The songs named in `public/songs` belong to their owners and are not included.
